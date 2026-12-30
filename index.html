@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./icons/nutricion/favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/nutricion/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Comidas, macros y alimentos con foto de la etiqueta. Todo guardado en tu móvil." />
+    <meta name="theme-color" content="#15803d" />
+    <!-- La app pinta su propio modo oscuro: así el navegador no la oscurece por su cuenta (y los textos no quedan negros) -->
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Mi Nutrición</title>
+    <script>
+      // Aplica el tema guardado antes de pintar para evitar un destello claro.
+      // Por defecto oscuro, también si el navegador no deja leer localStorage.
+      var t = 'dark';
+      try {
+        t = localStorage.getItem('tema') || 'dark';
+      } catch (e) {}
+      var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light dark';
+    </script>
+    <script type="module" crossorigin src="./assets/index-o8ydtwMO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CMGkV9Ol.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
