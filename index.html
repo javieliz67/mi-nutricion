@@ -23,10 +23,13 @@
       if (dark) document.documentElement.classList.add('dark');
       document.documentElement.style.colorScheme = dark ? 'dark' : 'light dark';
     </script>
-    <script type="module" crossorigin src="./assets/index-DKbiBrjo.js"></script>
+    <script type="module" crossorigin src="./assets/index-VIEOOGf9.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-492qyoeY.css">
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
   <body>
     <div id="root"></div>
+    <!-- Pantalla negra de la animación de inicio: así no se ve la app a medio cargar. La quita src/splash/splash.ts -->
+    <div id="splash" style="position:fixed;inset:0;z-index:2147483000;background:#000;animation:splash-safety 0s 6s forwards"></div>
+    <style>@keyframes splash-safety{to{visibility:hidden;pointer-events:none}}</style>
   </body>
 </html>
