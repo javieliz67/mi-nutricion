@@ -1,0 +1,14 @@
+{
+  "command": "preview",
+  "root": "/tmp/dist-web",
+  "configFile": "/home/user/src/vite.config.ts",
+  "mode": "production",
+  "pid": 9100,
+  "startTime": "linux:1798900119:41437",
+  "urls": {
+    "local": [
+      "http://localhost:4173/"
+    ],
+    "network": []
+  }
+}
